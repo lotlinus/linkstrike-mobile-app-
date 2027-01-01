@@ -1,0 +1,99 @@
+{
+ "id": "shirt.classic",
+ "name": "Classic",
+ "category": "shirt",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "shirt.classic.orange",
+   "name": "Orange",
+   "color": "#e0763a"
+  },
+  {
+   "id": "shirt.classic.teal",
+   "name": "Teal",
+   "color": "#16a085"
+  },
+  {
+   "id": "shirt.classic.purple",
+   "name": "Purple",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "shirt.classic.yellow",
+   "name": "Yellow",
+   "color": "#f2c94c"
+  },
+  {
+   "id": "shirt.classic.white",
+   "name": "White",
+   "color": "#e8e8e8"
+  },
+  {
+   "id": "shirt.classic.black",
+   "name": "Black",
+   "color": "#2b2b2b"
+  },
+  {
+   "id": "shirt.classic.pink",
+   "name": "Pink",
+   "color": "#e86fa3"
+  },
+  {
+   "id": "shirt.classic.green",
+   "name": "Green",
+   "color": "#4f9d4f"
+  },
+  {
+   "id": "shirt.classic.red",
+   "name": "Red",
+   "color": "#c9302c"
+  },
+  {
+   "id": "shirt.classic.blue",
+   "name": "Blue",
+   "color": "#2f62c9"
+  },
+  {
+   "id": "shirt.classic.navy",
+   "name": "Navy",
+   "color": "#1d2b52"
+  },
+  {
+   "id": "shirt.classic.sky",
+   "name": "Sky",
+   "color": "#58b7e8"
+  },
+  {
+   "id": "shirt.classic.lime",
+   "name": "Lime",
+   "color": "#8fc93a"
+  },
+  {
+   "id": "shirt.classic.maroon",
+   "name": "Maroon",
+   "color": "#7b1f2b"
+  },
+  {
+   "id": "shirt.classic.brown",
+   "name": "Brown",
+   "color": "#7a5230"
+  },
+  {
+   "id": "shirt.classic.grey",
+   "name": "Grey",
+   "color": "#8d939c"
+  },
+  {
+   "id": "shirt.classic.cream",
+   "name": "Cream",
+   "color": "#efe3c2"
+  },
+  {
+   "id": "shirt.classic.gold",
+   "name": "Gold",
+   "color": "#d8a321"
+  }
+ ]
+}

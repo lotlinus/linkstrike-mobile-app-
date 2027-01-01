@@ -1,0 +1,59 @@
+{
+ "id": "skin.classic",
+ "name": "Classic",
+ "category": "skin",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "skin.classic.fair",
+   "name": "Fair",
+   "color": "#f1c9a5"
+  },
+  {
+   "id": "skin.classic.tan",
+   "name": "Tan",
+   "color": "#d9a67a"
+  },
+  {
+   "id": "skin.classic.brown",
+   "name": "Brown",
+   "color": "#b9835a"
+  },
+  {
+   "id": "skin.classic.deep",
+   "name": "Deep",
+   "color": "#8d5a3b"
+  },
+  {
+   "id": "skin.classic.dark",
+   "name": "Dark",
+   "color": "#5e3a24"
+  },
+  {
+   "id": "skin.classic.porcelain",
+   "name": "Porcelain",
+   "color": "#f9ddc4"
+  },
+  {
+   "id": "skin.classic.peach",
+   "name": "Peach",
+   "color": "#eab98f"
+  },
+  {
+   "id": "skin.classic.honey",
+   "name": "Honey",
+   "color": "#c99059"
+  },
+  {
+   "id": "skin.classic.chestnut",
+   "name": "Chestnut",
+   "color": "#75432a"
+  },
+  {
+   "id": "skin.classic.ebony",
+   "name": "Ebony",
+   "color": "#46281a"
+  }
+ ]
+}

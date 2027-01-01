@@ -1,0 +1,24 @@
+{
+ "id": "eyes.classic",
+ "name": "Classic",
+ "category": "eyes",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "eyes.classic.neutral",
+   "name": "Neutral",
+   "style": "neutral"
+  },
+  {
+   "id": "eyes.classic.angry",
+   "name": "Angry",
+   "style": "angry"
+  },
+  {
+   "id": "eyes.classic.happy",
+   "name": "Happy",
+   "style": "happy"
+  }
+ ]
+}
