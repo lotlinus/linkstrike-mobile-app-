@@ -1,0 +1,59 @@
+{
+ "id": "hair_style.classic",
+ "name": "Classic",
+ "category": "hair_style",
+ "version": 2,
+ "format": 1,
+ "items": [
+  {
+   "id": "hair_style.classic.bald",
+   "name": "Bald",
+   "style": "bald"
+  },
+  {
+   "id": "hair_style.classic.mohawk",
+   "name": "Mohawk",
+   "style": "mohawk"
+  },
+  {
+   "id": "hair_style.classic.hightop",
+   "name": "High top",
+   "style": "hightop"
+  },
+  {
+   "id": "hair_style.classic.dreads",
+   "name": "Dreads",
+   "style": "dreads"
+  },
+  {
+   "id": "hair_style.classic.cornrows",
+   "name": "Cornrows",
+   "style": "cornrows"
+  },
+  {
+   "id": "hair_style.classic.bun",
+   "name": "Man bun",
+   "style": "bun"
+  },
+  {
+   "id": "hair_style.classic.spiky",
+   "name": "Spiky",
+   "style": "spiky"
+  },
+  {
+   "id": "hair_style.classic.braids",
+   "name": "Braids",
+   "style": "braids"
+  },
+  {
+   "id": "hair_style.classic.flat",
+   "name": "Flat top",
+   "style": "flat"
+  },
+  {
+   "id": "hair_style.classic.swept",
+   "name": "Swept",
+   "style": "swept"
+  }
+ ]
+}

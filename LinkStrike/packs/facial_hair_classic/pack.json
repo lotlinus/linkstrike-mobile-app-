@@ -1,0 +1,59 @@
+{
+ "id": "facial_hair.classic",
+ "name": "Classic",
+ "category": "facial_hair",
+ "version": 2,
+ "format": 1,
+ "items": [
+  {
+   "id": "facial_hair.classic.none",
+   "name": "None",
+   "style": "none"
+  },
+  {
+   "id": "facial_hair.classic.beard",
+   "name": "Full beard",
+   "style": "beard"
+  },
+  {
+   "id": "facial_hair.classic.boxed",
+   "name": "Boxed",
+   "style": "boxed"
+  },
+  {
+   "id": "facial_hair.classic.stubble",
+   "name": "Stubble",
+   "style": "stubble"
+  },
+  {
+   "id": "facial_hair.classic.handlebar",
+   "name": "Handlebar",
+   "style": "handlebar"
+  },
+  {
+   "id": "facial_hair.classic.chinstrap",
+   "name": "Chin strap",
+   "style": "chinstrap"
+  },
+  {
+   "id": "facial_hair.classic.braided",
+   "name": "Braided",
+   "style": "braided"
+  },
+  {
+   "id": "facial_hair.classic.goatee",
+   "name": "Goatee",
+   "style": "goatee"
+  },
+  {
+   "id": "facial_hair.classic.chops",
+   "name": "Chops",
+   "style": "chops"
+  },
+  {
+   "id": "facial_hair.classic.forked",
+   "name": "Forked",
+   "style": "forked"
+  }
+ ]
+}

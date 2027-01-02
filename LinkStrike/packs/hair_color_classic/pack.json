@@ -1,0 +1,89 @@
+{
+ "id": "hair_color.classic",
+ "name": "Classic",
+ "category": "hair_color",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "hair_color.classic.black",
+   "name": "Black",
+   "color": "#1c1c1c"
+  },
+  {
+   "id": "hair_color.classic.brown",
+   "name": "Brown",
+   "color": "#5a3825"
+  },
+  {
+   "id": "hair_color.classic.dark_brown",
+   "name": "Dark brown",
+   "color": "#2a1a12"
+  },
+  {
+   "id": "hair_color.classic.blonde",
+   "name": "Blonde",
+   "color": "#c9a35a"
+  },
+  {
+   "id": "hair_color.classic.ginger",
+   "name": "Ginger",
+   "color": "#b5532a"
+  },
+  {
+   "id": "hair_color.classic.grey",
+   "name": "Grey",
+   "color": "#8a8a8a"
+  },
+  {
+   "id": "hair_color.classic.jet",
+   "name": "Jet",
+   "color": "#0e0e12"
+  },
+  {
+   "id": "hair_color.classic.auburn",
+   "name": "Auburn",
+   "color": "#8a3324"
+  },
+  {
+   "id": "hair_color.classic.red",
+   "name": "Red",
+   "color": "#c0392b"
+  },
+  {
+   "id": "hair_color.classic.platinum",
+   "name": "Platinum",
+   "color": "#eee6cf"
+  },
+  {
+   "id": "hair_color.classic.white",
+   "name": "White",
+   "color": "#f4f4f4"
+  },
+  {
+   "id": "hair_color.classic.blue",
+   "name": "Blue",
+   "color": "#2f6fe0"
+  },
+  {
+   "id": "hair_color.classic.green",
+   "name": "Green",
+   "color": "#2e9e5b"
+  },
+  {
+   "id": "hair_color.classic.purple",
+   "name": "Purple",
+   "color": "#7d3cb5"
+  },
+  {
+   "id": "hair_color.classic.pink",
+   "name": "Pink",
+   "color": "#e8569a"
+  },
+  {
+   "id": "hair_color.classic.teal",
+   "name": "Teal",
+   "color": "#1aa6a6"
+  }
+ ]
+}

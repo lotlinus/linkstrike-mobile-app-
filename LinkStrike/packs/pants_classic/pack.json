@@ -1,0 +1,99 @@
+{
+ "id": "pants.classic",
+ "name": "Classic",
+ "category": "pants",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "pants.classic.navy",
+   "name": "Navy",
+   "color": "#34456b"
+  },
+  {
+   "id": "pants.classic.black",
+   "name": "Black",
+   "color": "#232323"
+  },
+  {
+   "id": "pants.classic.khaki",
+   "name": "Khaki",
+   "color": "#b79f6a"
+  },
+  {
+   "id": "pants.classic.grey",
+   "name": "Grey",
+   "color": "#6d7480"
+  },
+  {
+   "id": "pants.classic.denim",
+   "name": "Denim",
+   "color": "#4a6fa5"
+  },
+  {
+   "id": "pants.classic.olive",
+   "name": "Olive",
+   "color": "#5a6b3a"
+  },
+  {
+   "id": "pants.classic.brown",
+   "name": "Brown",
+   "color": "#6b4a2f"
+  },
+  {
+   "id": "pants.classic.tan",
+   "name": "Tan",
+   "color": "#b89a6a"
+  },
+  {
+   "id": "pants.classic.white",
+   "name": "White",
+   "color": "#e8e8e8"
+  },
+  {
+   "id": "pants.classic.red",
+   "name": "Red",
+   "color": "#8f2b2b"
+  },
+  {
+   "id": "pants.classic.blue",
+   "name": "Blue",
+   "color": "#2b55a0"
+  },
+  {
+   "id": "pants.classic.green",
+   "name": "Green",
+   "color": "#2f6b45"
+  },
+  {
+   "id": "pants.classic.purple",
+   "name": "Purple",
+   "color": "#55397a"
+  },
+  {
+   "id": "pants.classic.charcoal",
+   "name": "Charcoal",
+   "color": "#33363d"
+  },
+  {
+   "id": "pants.classic.beige",
+   "name": "Beige",
+   "color": "#d5c4a1"
+  },
+  {
+   "id": "pants.classic.maroon",
+   "name": "Maroon",
+   "color": "#5e1f2a"
+  },
+  {
+   "id": "pants.classic.sky",
+   "name": "Sky",
+   "color": "#7fb2d9"
+  },
+  {
+   "id": "pants.classic.camo",
+   "name": "Camo",
+   "color": "#5b6236"
+  }
+ ]
+}

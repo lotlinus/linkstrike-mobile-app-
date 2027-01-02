@@ -1,0 +1,39 @@
+{
+ "id": "skin.metallic",
+ "name": "Metallic",
+ "category": "skin",
+ "version": 1,
+ "format": 1,
+ "items": [
+  {
+   "id": "skin.metallic.gold",
+   "name": "Gold",
+   "color": "#d4af37"
+  },
+  {
+   "id": "skin.metallic.chrome",
+   "name": "Chrome",
+   "color": "#c7ced8"
+  },
+  {
+   "id": "skin.metallic.bronze",
+   "name": "Bronze",
+   "color": "#a9713f"
+  },
+  {
+   "id": "skin.metallic.copper",
+   "name": "Copper",
+   "color": "#c46b45"
+  },
+  {
+   "id": "skin.metallic.steel",
+   "name": "Steel",
+   "color": "#8494a8"
+  },
+  {
+   "id": "skin.metallic.rose",
+   "name": "Rose",
+   "color": "#dca1a0"
+  }
+ ]
+}
